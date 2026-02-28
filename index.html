@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pink Paws Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="game-container">
+      <h1>🌸Pink Paws Adventure🌸</h1>
+
+      <!-- UI (hidden at start) -->
+      <div id="ui" class="hud">
+        Score: <span id="score">0</span> |
+        Lives: <span id="lives">3</span> |
+        Level: <span id="level">1</span> |
+        Character: <span id="character">Panda</span>
+      </div>
+
+      <!-- Start screen -->
+      <div id="startScreen" class="card">
+        <h2>Welcome to Pink Paws Adventure! 💖</h2>
+        <p>Use Arrow keys to move, Space to jump</p>
+
+        <div class="character-select">
+          <p>Choose your cute friend:</p>
+          <div class="character-options">
+            <button class="character-option selected" data-index="0">🐼 Panda</button>
+            <button class="character-option" data-index="1">🐱 Cat</button>
+            <button class="character-option" data-index="2">🐶 Dog</button>
+            <button class="character-option" data-index="3">🐰 Rabbit</button>
+          </div>
+        </div>
+
+        <button id="startBtn">Start Game</button>
+      </div>
+
+      <!-- Game canvas -->
+      <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+      <!-- Game over screen -->
+      <div id="gameOverScreen" class="card game-over">
+        <h2>Game Over 💔</h2>
+        <p>You hit too many trees. Want to try again?</p>
+        <button id="playAgainBtn">Play Again</button>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <div class="footer-title">How to play</div>
+      <div class="footer-keys">
+        ← / A: move left &nbsp;·&nbsp;
+        → / D: move right &nbsp;·&nbsp;
+        Space / W / ↑: jump
+      </div>
+      <div class="footer-credit">
+        Created by Jemaica Jhade
+      </div>
+    </div>
+  </div>
+
+<script src="game.js"></script>
+</body>
+</html>
